@@ -22,3 +22,16 @@ There are some useful video links on this page. This is a summary of them.
     - Users log in to a SNowflake account. Security is set via roles.  
     - SQL code is structured in worksheet and worksheet are associated with Database, Schema and Warehouse.  
     - History tab, can view queries from the last 14 days.  
+3. [Getting Started - Introduction to Virtual Warehouses](https://www.youtube.com/watch?v=iOsMbqIDPss)  
+    - A virtual warehouse is one or more clusters of compute resources (servers).. 
+    - Used for DML operations.  
+    - T-shirt size from XS and onwards (each new size doubles the servers).   
+    - No limits in how you structure the use of virtual warehouses.  
+    - Can be created via webui or sql.  
+    - Only consumes credits when in use.  
+    - Takes a few minutes to provision first time, can take > 5min for XL an lager warehouses.  
+    - Queries in progress do not take advantage of resizing the warehouse, only new incoming queries.  
+    - Enterprise Edition - Multi Cluster Warehousing.  
+    - Monitor usage in the webui.  
+    - Price in credits are 1 minute always, then in seconds. Based on size and time.  
+    - Recommendation is to start with size L or XL and then manually try your queries and choose warehouse size.  
