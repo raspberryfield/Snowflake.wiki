@@ -1,4 +1,4 @@
 # Snowflake
 A summary of the official Snowflake documentation.  
 
-1. [[Introduction]]  
+1. [[Getting Started]]    
