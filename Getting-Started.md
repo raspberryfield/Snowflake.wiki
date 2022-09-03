@@ -1,9 +1,12 @@
 # [Getting Started](https://docs.snowflake.com/en/user-guide-getting-started.html#getting-started)  
 
 * [Videos](#videos)  
-* [Before You Begin](#before-you-begin)
+* [Before You Begin](#before-you-begin)  
+    * [Browser Requirements](#browser-requirements)  
+    * [SnowSQL OS Platform Requirements](#snowsql-os-platform-requirements)  
+    * [JDBC and ODBC OS Platform Requirements](#jdbc-and-odbc-os-platform-requirements)  
 
-## Videos  
+## [Videos](#https://docs.snowflake.com/en/user-guide-getting-started.html#getting-started)  
 There are some useful video links on this page. This is a summary of them.  
 
 1. [Getting Started - Architecture & Key Concepts](https://www.youtube.com/watch?v=dZlBCLLL7UA)  
@@ -65,4 +68,22 @@ There are some useful video links on this page. This is a summary of them.
     - See partner connect to see which ETL/ELT tools/partners Snowflake recommends.  
     - From the WebUI there is a data load button to load data directly into Snowflake.  
 
-## [Before You Begin](https://docs.snowflake.com/en/user-guide/setup.html#before-you-begin)
+## [Before You Begin](https://docs.snowflake.com/en/user-guide/setup.html#before-you-begin)  
+- You can access your Snowflake account by these methods:
+    - WebUI, with any of the more popular webbrowsers.  
+        > Snowflake recommends Chrome, it is by far the most tested one.  
+    - SnowSQL, the Snowflake CLI client.  
+    - Any client that supports **JDBC** or **ODBC**.  
+    - 3rd-party partner software (see partner connect).  
+
+### [Browser Requirements](https://docs.snowflake.com/en/user-guide/setup.html#browser-requirements)  
+> Note! Different requirements for the later version of the WebUI (Snowsight). Browser requirements for Snowsight: [Browser Requirements](https://docs.snowflake.com/en/user-guide/ui-snowsight-gs.html#browser-requirements).  
+
+### [SnowSQL OS Platform Requirements](https://docs.snowflake.com/en/user-guide/setup.html#snowsql-os-platform-requirements)  
+About the [SnowSQL Client](https://docs.snowflake.com/en/user-guide/snowsql.html).  
+
+### [JDBC and ODBC OS Platform Requirements](https://docs.snowflake.com/en/user-guide/setup.html#jdbc-and-odbc-os-platform-requirements)  
+Download the [JDBC](https://repo1.maven.org/maven2/net/snowflake/snowflake-jdbc/) driver.  
+Download the [ODBC](https://sfc-repo.snowflakecomputing.com/odbc/index.html) driver.  
+
+[To top of page.](#getting-started)
