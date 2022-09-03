@@ -1,6 +1,9 @@
-# Getting Started  
+# [Getting Started](https://docs.snowflake.com/en/user-guide-getting-started.html#getting-started)  
 
+* [Videos](#videos)  
+* [Before You Begin](#before-you-begin)
 
+## Videos  
 There are some useful video links on this page. This is a summary of them.  
 
 1. [Getting Started - Architecture & Key Concepts](https://www.youtube.com/watch?v=dZlBCLLL7UA)  
@@ -35,3 +38,31 @@ There are some useful video links on this page. This is a summary of them.
     - Monitor usage in the webui.  
     - Price in credits are 1 minute always, then in seconds. Based on size and time.  
     - Recommendation is to start with size L or XL and then manually try your queries and choose warehouse size.  
+4. [Getting Started - Introduction to Worksheets & Queries](https://www.youtube.com/watch?v=mH4pvxcfNYw)  
+    - Databases and schemas are logical containers.  
+    - Security and access are based on role, a role is assigned to a user.  
+    - Public schema is the default schema.  
+    - Zero copy cloning is possible on databases, schemas or tables.  
+    - Only when you change the data after a clone, you consume additional storage.  
+    - All snowflake accounts should have the Snowflake Sample Database (read only), if not, contact the support.  
+    - Important! The worksheet in the webui is associated with other settings (called context), like role and schema, than you default log in.  
+    - There are prloaded tutorial worksheets in your snowflake account.  
+    - Query plan is always saved for each query (profile).  
+5. [Getting Started - Introduction to Data Loading](https://www.youtube.com/watch?v=us6MChC8T9Y)  
+    - 4 options to load data into Snowflake:  
+        - WebUI - (limited amount of data)  
+        - SQL - (Via worksheets or SnowSQL)
+        - Snowpipe
+        - ETL tool
+    - Supported formats: CSV, XML, JSON, AVRO, ORC, Parquet.
+    - Load data:
+        - 1. Create a *stage*, area in Azure, GCP or AWS (called external stage) (or internal stage in Snowflake itself, useful if you don't want to use another cloud provider technology).  
+        - 2. Load data from stage to Snowflake.  
+    - Data loading is done by a warehouse.  
+    - Using SnowSQL CLI and PUT command to move files from your local host to an internal stage, it uses GZIP compression by default.  
+    - Many options how to handle data loaded from file when it encounter an error.  
+    - When loading data from an external stage with Snowpipe, it has its own compute strategy and continously loads data (streams) from the stage, no deticated warehouse is used.  
+    - See partner connect to see which ETL/ELT tools/partners Snowflake recommends.  
+    - From the WebUI there is a data load button to load data directly into Snowflake.  
+
+## [Before You Begin](https://docs.snowflake.com/en/user-guide/setup.html#before-you-begin)
