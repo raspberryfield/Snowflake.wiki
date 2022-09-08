@@ -3,7 +3,7 @@
 ## 1. Signup
 [https://signup.snowflake.com/](https://signup.snowflake.com/)  
 
-![Signup for a Snowflake free trail account](/Images/How-to-Create-a-Trail-Account/signup.png)  
+![Signup for a Snowflake free trail account](Images/How-to-Create-a-Trail-Account/signup.png)  
 
 ## 2. Choose Snowflake Edition and Cloud
 My recommended settings when trying Snowflake:
@@ -12,7 +12,7 @@ My recommended settings when trying Snowflake:
 * Cloud provider: **AWS** (Snowflake was born here and many functionalities could be simplier, e.g. snowpipe integrations. But choose the cloud provider you are familiar with.).  
 * Physical location of the provisioning (drop down menu): Choose the location closest to you. 
 
-![Choose Account settings](/Images/How-to-Create-a-Trail-Account/edition-and-cloud.png) 
+![Choose Account settings](//Images/How-to-Create-a-Trail-Account/edition-and-cloud.png) 
 
 ## 3. (Optional) Watch the getting started videos
 After you submit the form, Snowflake will send you a confirmation link.
@@ -26,7 +26,7 @@ There will also be a few videos you can watch to get faster onboarded on Snowfla
 You will recieve an email with an activation link. Click on the link/button.  
 > Note! Make note of the direct link in the email, write it down.  
 
-![Active your Snowflake account](/Images/How-to-Create-a-Trail-Account/activation-link.png)  
+![Active your Snowflake account](./Images/How-to-Create-a-Trail-Account/activation-link.png)  
 
 ## 5. Choose Credentials  
 Pick your credentials:  
