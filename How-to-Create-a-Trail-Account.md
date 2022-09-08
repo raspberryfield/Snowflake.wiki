@@ -7,6 +7,11 @@
 
 [[SNOWFLAKE.WIKI/Images/How-to-Create-a-Trail-Account/signup.png]]
 [[SNOWFLAKE.WIKI/master/Images/How-to-Create-a-Trail-Account/signup.png]]
+../../blob/master/images/myimage.jpg
+
+![Signup for a Snowflake free trail account](../../blob/master/Images/How-to-Create-a-Trail-Account/signup.png)  
+
+![Signup for a Snowflake free trail account](../../blob/master/Images/How-to-Create-a-Trail-Account/signup.png)  
 
 ## 2. Choose Snowflake Edition and Cloud
 My recommended settings when trying Snowflake:
