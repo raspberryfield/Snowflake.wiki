@@ -26,7 +26,7 @@ There will also be a few videos you can watch to get faster onboarded on Snowfla
 You will recieve an email with an activation link. Click on the link/button.  
 > Note! Make note of the direct link in the email, write it down.  
 
-![Active your Snowflake account](./Images/How-to-Create-a-Trail-Account/activation-link.png)  
+![Active your Snowflake account](../Images/How-to-Create-a-Trail-Account/activation-link.png)  
 
 ## 5. Choose Credentials  
 Pick your credentials:  
