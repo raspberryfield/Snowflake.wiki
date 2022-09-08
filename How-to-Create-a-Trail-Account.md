@@ -5,7 +5,7 @@
 
 ![Signup for a Snowflake free trail account](Images/How-to-Create-a-Trail-Account/signup.png)  
 
-[[Images/How-to-Create-a-Trail-Account/signup.png]]
+[[Images/signup.png]]
 
 ## 2. Choose Snowflake Edition and Cloud
 My recommended settings when trying Snowflake:
