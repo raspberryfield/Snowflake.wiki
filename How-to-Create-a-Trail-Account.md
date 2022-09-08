@@ -11,7 +11,10 @@
 
 ![Signup for a Snowflake free trail account](../../blob/master/Images/How-to-Create-a-Trail-Account/signup.png)  
 
-![Signup for a Snowflake free trail account](../../blob/master/Images/How-to-Create-a-Trail-Account/signup.png)  
+![Signup for a Snowflake free trail account](https://github.com/raspberryfield/Snowflake/wiki/Images/How-to-Create-a-Trail-Account/signup.png)  
+
+https://github.com/project/repo/wiki/MyPage
+https://github.com/raspberryfield/Snowflake/wiki/Images
 
 ## 2. Choose Snowflake Edition and Cloud
 My recommended settings when trying Snowflake:
